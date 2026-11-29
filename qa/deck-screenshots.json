@@ -207,6 +207,13 @@
       "url": "https://exodus.mybibleexplorer.com/",
       "bytes": 317060,
       "sha256": "124337e5382048077ae4fd5453c19dc1b5dd161b58ac5daaa723ca772609fc7f"
+    },
+    {
+      "id": "leviticus",
+      "file": "screenshots/leviticus.png",
+      "url": "https://leviticus.mybibleexplorer.com/",
+      "bytes": 345349,
+      "sha256": "e6e9048e8151f249f411f5695469f271487bf261aa93c665de6d61d5c881e3ba"
     }
   ]
 }

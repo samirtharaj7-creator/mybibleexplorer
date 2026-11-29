@@ -565,6 +565,24 @@
       "validate": [
         "npm run deploy:check"
       ]
+    },
+    {
+      "id": "leviticus",
+      "domain": "leviticus.mybibleexplorer.com",
+      "repo": "Leviticus",
+      "artifactRoot": "out",
+      "stack": "next-static-export",
+      "build": [
+        "npm run build"
+      ],
+      "routeSeeds": [
+        "/",
+        "/background/",
+        "/leviticus/1/"
+      ],
+      "validate": [
+        "npm run deploy:check"
+      ]
     }
   ]
 }

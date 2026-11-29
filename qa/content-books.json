@@ -194,6 +194,14 @@
       "book": "Exodus",
       "chapterCount": 40,
       "maxWordNotes": 2
+    },
+    {
+      "site": "leviticus",
+      "repo": "Leviticus",
+      "root": "content/leviticus",
+      "book": "Leviticus",
+      "chapterCount": 27,
+      "maxWordNotes": 2
     }
   ]
 }
