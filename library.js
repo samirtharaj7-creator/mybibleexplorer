@@ -18,6 +18,7 @@
       ["Genesis", "https://genesis.mybibleexplorer.com/"],
       ["Exodus", "https://exodus.mybibleexplorer.com/"],
       ["Leviticus", "https://leviticus.mybibleexplorer.com/"],
+      ["Deuteronomy", "https://deuteronomy.mybibleexplorer.com/"],
       ["Psalms", "https://psalms.mybibleexplorer.com/"],
       ["Isaiah", "https://isaiah.mybibleexplorer.com/"],
       ["Daniel", "https://daniel.mybibleexplorer.com/"],

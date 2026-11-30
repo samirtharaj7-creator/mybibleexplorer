@@ -583,6 +583,24 @@
       "validate": [
         "npm run deploy:check"
       ]
+    },
+    {
+      "id": "deuteronomy",
+      "domain": "deuteronomy.mybibleexplorer.com",
+      "repo": "Deuteronomy",
+      "artifactRoot": "out",
+      "stack": "next-static-export",
+      "build": [
+        "npm run build"
+      ],
+      "routeSeeds": [
+        "/",
+        "/background/",
+        "/deuteronomy/1/"
+      ],
+      "validate": [
+        "npm run deploy:check"
+      ]
     }
   ]
 }

@@ -202,6 +202,14 @@
       "book": "Leviticus",
       "chapterCount": 27,
       "maxWordNotes": 2
+    },
+    {
+      "site": "deuteronomy",
+      "repo": "Deuteronomy",
+      "root": "content/deuteronomy",
+      "book": "Deuteronomy",
+      "chapterCount": 34,
+      "maxWordNotes": 2
     }
   ]
 }

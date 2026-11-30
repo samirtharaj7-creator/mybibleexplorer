@@ -214,6 +214,13 @@
       "url": "https://leviticus.mybibleexplorer.com/",
       "bytes": 345349,
       "sha256": "e6e9048e8151f249f411f5695469f271487bf261aa93c665de6d61d5c881e3ba"
+    },
+    {
+      "id": "deuteronomy",
+      "file": "screenshots/deuteronomy.png",
+      "url": "https://deuteronomy.mybibleexplorer.com/",
+      "bytes": 818138,
+      "sha256": "811e004337ae1be219b8ef3a3649efc990362db6c7a5c5c34c7d4cb26986080e"
     }
   ]
 }
