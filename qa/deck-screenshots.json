@@ -228,6 +228,13 @@
       "url": "https://numbers.mybibleexplorer.com/",
       "bytes": 311846,
       "sha256": "8c300abe442672d4c8f5f9b2b354405d19a07c32c171ccb24095689f6c5bb0ab"
+    },
+    {
+      "id": "joshua",
+      "file": "screenshots/joshua.png",
+      "url": "https://joshua.mybibleexplorer.com/",
+      "bytes": 690067,
+      "sha256": "ad372be347becceb7cc10fb37ad079f75de27d9e972ddf4ca3747c09097f2da3"
     }
   ]
 }

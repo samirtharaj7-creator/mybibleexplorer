@@ -619,6 +619,24 @@
       "validate": [
         "npm run deploy:check"
       ]
+    },
+    {
+      "id": "joshua",
+      "domain": "joshua.mybibleexplorer.com",
+      "repo": "Joshua",
+      "artifactRoot": "out",
+      "stack": "next-static-export",
+      "build": [
+        "npm run build"
+      ],
+      "routeSeeds": [
+        "/",
+        "/background/",
+        "/joshua/1/"
+      ],
+      "validate": [
+        "npm run deploy:check"
+      ]
     }
   ]
 }

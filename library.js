@@ -20,6 +20,7 @@
       ["Leviticus", "https://leviticus.mybibleexplorer.com/"],
       ["Numbers", "https://numbers.mybibleexplorer.com/"],
       ["Deuteronomy", "https://deuteronomy.mybibleexplorer.com/"],
+      ["Joshua", "https://joshua.mybibleexplorer.com/"],
       ["Psalms", "https://psalms.mybibleexplorer.com/"],
       ["Isaiah", "https://isaiah.mybibleexplorer.com/"],
       ["Daniel", "https://daniel.mybibleexplorer.com/"],

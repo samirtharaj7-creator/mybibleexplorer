@@ -17,7 +17,7 @@ function pngSize(buffer) {
   return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
 }
 
-if (manifest.screenshots.length !== 31) errors.push(`Expected 31 deck screenshots; found ${manifest.screenshots.length}.`);
+if (manifest.screenshots.length !== 32) errors.push(`Expected 32 deck screenshots; found ${manifest.screenshots.length}.`);
 if (Number.isNaN(Date.parse(manifest.capture.capturedAt))) errors.push("Capture manifest has no valid capturedAt timestamp.");
 if (manifest.capture.cardFit !== "cover" || manifest.capture.cardPosition !== "top center") {
   errors.push("Capture manifest does not match the hub card crop CSS.");

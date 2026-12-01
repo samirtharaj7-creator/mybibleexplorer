@@ -218,6 +218,14 @@
       "book": "Numbers",
       "chapterCount": 36,
       "maxWordNotes": 2
+    },
+    {
+      "site": "joshua",
+      "repo": "Joshua",
+      "root": "content/joshua",
+      "book": "Joshua",
+      "chapterCount": 24,
+      "maxWordNotes": 2
     }
   ]
 }
