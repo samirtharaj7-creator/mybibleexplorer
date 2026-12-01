@@ -221,6 +221,13 @@
       "url": "https://deuteronomy.mybibleexplorer.com/",
       "bytes": 818138,
       "sha256": "811e004337ae1be219b8ef3a3649efc990362db6c7a5c5c34c7d4cb26986080e"
+    },
+    {
+      "id": "numbers",
+      "file": "screenshots/numbers.png",
+      "url": "https://numbers.mybibleexplorer.com/",
+      "bytes": 311846,
+      "sha256": "8c300abe442672d4c8f5f9b2b354405d19a07c32c171ccb24095689f6c5bb0ab"
     }
   ]
 }

@@ -601,6 +601,24 @@
       "validate": [
         "npm run deploy:check"
       ]
+    },
+    {
+      "id": "numbers",
+      "domain": "numbers.mybibleexplorer.com",
+      "repo": "Numbers",
+      "artifactRoot": "out",
+      "stack": "next-static-export",
+      "build": [
+        "npm run build"
+      ],
+      "routeSeeds": [
+        "/",
+        "/background/",
+        "/numbers/1/"
+      ],
+      "validate": [
+        "npm run deploy:check"
+      ]
     }
   ]
 }

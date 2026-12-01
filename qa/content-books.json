@@ -210,6 +210,14 @@
       "book": "Deuteronomy",
       "chapterCount": 34,
       "maxWordNotes": 2
+    },
+    {
+      "site": "numbers",
+      "repo": "Numbers",
+      "root": "content/numbers",
+      "book": "Numbers",
+      "chapterCount": 36,
+      "maxWordNotes": 2
     }
   ]
 }
