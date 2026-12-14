@@ -637,6 +637,24 @@
       "validate": [
         "npm run deploy:check"
       ]
+    },
+    {
+      "id": "judges",
+      "domain": "judges.mybibleexplorer.com",
+      "repo": "Judges",
+      "artifactRoot": "out",
+      "stack": "next-static-export",
+      "build": [
+        "npm run build"
+      ],
+      "routeSeeds": [
+        "/",
+        "/background/",
+        "/judges/1/"
+      ],
+      "validate": [
+        "npm run deploy:check"
+      ]
     }
   ]
 }

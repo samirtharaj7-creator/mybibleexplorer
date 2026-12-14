@@ -226,6 +226,14 @@
       "book": "Joshua",
       "chapterCount": 24,
       "maxWordNotes": 2
+    },
+    {
+      "site": "judges",
+      "repo": "Judges",
+      "root": "content/judges",
+      "book": "Judges",
+      "chapterCount": 21,
+      "maxWordNotes": 2
     }
   ]
 }

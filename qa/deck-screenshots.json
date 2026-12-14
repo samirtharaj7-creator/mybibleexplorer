@@ -235,6 +235,13 @@
       "url": "https://joshua.mybibleexplorer.com/",
       "bytes": 690067,
       "sha256": "ad372be347becceb7cc10fb37ad079f75de27d9e972ddf4ca3747c09097f2da3"
+    },
+    {
+      "id": "judges",
+      "file": "screenshots/judges.png",
+      "url": "https://judges.mybibleexplorer.com/",
+      "bytes": 655142,
+      "sha256": "1772017f1ce621da172286465ca11f976bb59483bcb217b6ba19d323433c3d92"
     }
   ]
 }
